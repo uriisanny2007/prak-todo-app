@@ -1,0 +1,13 @@
+{
+  "name": "prak-todo-app",
+  "version": "1.0.0",
+  "description": "Todo List App for Practice",
+  "main": "src/js/app.js",
+  "type": "module",
+  "scripts": {
+    "lint": "eslint src/js/"
+  },
+  "devDependencies": {
+    "eslint": "^9.0.0"
+  }
+}
